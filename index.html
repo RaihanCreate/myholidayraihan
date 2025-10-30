@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY HOLIDAY - Raihan Nur Hidayat</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1e5799 0%, #207cca 51%, #2989d8 100%);
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        nav {
+            background-color: #2c3e50;
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            margin: 0 0.5rem;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        nav a:hover {
+            background-color: #3498db;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        
+        .content {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+        
+        .content h2 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+        
+        .gallery img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+        
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+        
+        .video-container {
+            position: relative;
+            width: 100%;
+            height: 0;
+            padding-bottom: 56.25%; /* Rasio 16:9 */
+            margin: 1.5rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+        
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        
+        ul, ol {
+            margin: 1rem 0;
+            padding-left: 2rem;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .frame-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+        
+        .frame {
+            flex: 1;
+            min-width: 300px;
+            height: 300px;
+            border: 2px solid #3498db;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .frame iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .student-info {
+            background-color: #e8f4fc;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid #3498db;
+        }
+        
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav a {
+                margin: 0.25rem 0;
+                width: 80%;
+                text-align: center;
+            }
+            
+            .frame-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Audio Background -->
+    <audio id="background-music" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+    
+    <header>
+        <h1>MY HOLIDAY</h1>
+        <p>Menjelajahi Keindahan Alam dan Budaya Nusantara</p>
+    </header>
+    
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#destinasi">Destinasi Populer</a>
+        <a href="#budaya">Budaya</a>
+        <a href="#kuliner">Kuliner</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+    
+    <div class="container">
+        <div class="student-info">
+            <h3>PEMBUAT WEB</h3>
+            <p><strong>Nama:</strong> Raihan Nur Hidayat</p>
+            <p><strong>NIM:</strong> 231011402418</p>
+            <p><strong>Mata Kuliah:</strong> Pemrograman Web 1</p>
+        </div>
+        
+        <div class="content" id="home">
+            <h2>Selamat Datang di Wisata Indonesia</h2>
+            <p>Indonesia adalah negara kepulauan terbesar di dunia dengan lebih dari 17.000 pulau. Negara ini memiliki kekayaan alam dan budaya yang luar biasa, mulai dari pantai yang memukau, gunung yang menjulang tinggi, hingga keragaman budaya yang kaya.</p>
+            
+            <div class="gallery">
+                <img src="https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Bali">
+                <img src="https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Raja Ampat">
+                <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Borobudur">
+                <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Bromo">
+            </div>
+            
+            <div class="video-container">
+                <iframe 
+                    src="https://www.youtube.com/embed/fJ4jfvS5v4o" 
+                    title="Video Wisata Indonesia" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+            
+            <p>Website ini akan membawa Anda menjelajahi berbagai destinasi wisata menakjubkan di Indonesia, mulai dari ujung barat hingga timur Nusantara.</p>
+        </div>
+        
+        <div class="content" id="destinasi">
+            <h2>Destinasi Populer</h2>
+            <p>Berikut adalah beberapa destinasi wisata populer di Indonesia yang wajib dikunjungi:</p>
+            
+            <ol>
+                <li><strong>Bali</strong> - Pulau Dewata dengan pantai yang indah dan budaya yang kaya</li>
+                <li><strong>Yogyakarta</strong> - Kota budaya dengan Candi Borobudur dan Prambanan</li>
+                <li><strong>Raja Ampat</strong> - Surga bagi penyelam dengan keanekaragaman hayati laut terbaik di dunia</li>
+                <li><strong>Lombok</strong> - Pulau dengan Gunung Rinjani dan pantai yang masih alami</li>
+                <li><strong>Toraja</strong> - Daerah dengan budaya dan tradisi pemakaman yang unik</li>
+                <li><strong>Komodo</strong> - Pulau habitat asli komodo, kadal terbesar di dunia</li>
+                <li><strong>Bunaken</strong> - Taman laut dengan terumbu karang yang menakjubkan</li>
+            </ol>
+            
+            <h3>Jadwal Perjalanan Wisata</h3>
+            <table>
+                <tr>
+                    <th>Destinasi</th>
+                    <th>Waktu Terbaik</th>
+                    <th>Durasi</th>
+                    <th>Estimasi Biaya</th>
+                </tr>
+                <tr>
+                    <td>Bali</td>
+                    <td>April - Oktober</td>
+                    <td>5-7 hari</td>
+                    <td>Rp 3-5 juta</td>
+                </tr>
+                <tr>
+                    <td>Yogyakarta</td>
+                    <td>Mei - September</td>
+                    <td>3-4 hari</td>
+                    <td>Rp 1.5-2.5 juta</td>
+                </tr>
+                <tr>
+                    <td>Raja Ampat</td>
+                    <td>Oktober - April</td>
+                    <td>7-10 hari</td>
+                    <td>Rp 8-12 juta</td>
+                </tr>
+                <tr>
+                    <td>Lombok</td>
+                    <td>April - November</td>
+                    <td>4-6 hari</td>
+                    <td>Rp 2.5-4 juta</td>
+                </tr>
+            </table>
+        </div>
+        
+        <div class="content" id="budaya">
+            <h2>Keanekaragaman Budaya</h2>
+            <p>Indonesia memiliki lebih dari 300 kelompok etnis dengan budaya yang berbeda-beda. Setiap daerah memiliki adat istiadat, bahasa, seni, dan tradisi yang unik.</p>
+            
+            <ul>
+                <li><strong>Tari Tradisional</strong> - Seperti Tari Kecak dari Bali, Tari Saman dari Aceh, dan Tari Pendet dari Bali</li>
+                <li><strong>Musik Tradisional</strong> - Gamelan dari Jawa, Angklung dari Sunda, dan Kolintang dari Sulawesi Utara</li>
+                <li><strong>Upacara Adat</strong> - Seperti Ngaben di Bali, Rambu Solo di Toraja, dan Tabuik di Sumatra Barat</li>
+                <li><strong>Rumah Adat</strong> - Rumah Gadang dari Minangkabau, Rumah Tongkonan dari Toraja, dan Rumah Joglo dari Jawa</li>
+                <li><strong>Pakaian Tradisional</strong> - Seperti Kebaya, Batik, Ulos, dan Songket</li>
+            </ul>
+            
+            <div class="frame-container">
+               
+                <div class="frame">
+                    <iframe src="https://id.wikipedia.org/wiki/Budaya_Indonesia" title="Wikipedia Budaya Indonesia"></iframe>
+                </div>
+            </div>
+        </div>
+        
+        <div class="content" id="kuliner">
+            <h2>Kuliner Nusantara</h2>
+            <p>Masakan Indonesia sangat beragam, dengan cita rasa yang khas di setiap daerah. Berikut adalah beberapa makanan khas Indonesia yang terkenal:</p>
+            
+            <ol>
+                <li><strong>Rendang</strong> - Masakan daging dengan bumbu rempah yang kaya dari Sumatra Barat</li>
+                <li><strong>Sate</strong> - Daging yang ditusuk dan dibakar, disajikan dengan saus kacang</li>
+                <li><strong>Nasi Goreng</strong> - Masakan nasi yang digoreng dengan bumbu dan tambahan lainnya</li>
+                <li><strong>Gado-gado</strong> - Salad sayuran dengan saus kacang dari Jawa</li>
+                <li><strong>Soto</strong> - Sup tradisional dengan berbagai variasi di setiap daerah</li>
+                <li><strong>Pempek</strong> - Makanan dari ikan dan sagu khas Palembang</li>
+                <li><strong>Bakso</strong> - Bakso daging sapi dengan kuah kaldu yang gurih</li>
+            </ol>
+            
+            <h3>Resep Makanan Tradisional</h3>
+            <table>
+                <tr>
+                    <th>Makanan</th>
+                    <th>Daerah Asal</th>
+                    <th>Bahan Utama</th>
+                    <th>Tingkat Kesulitan</th>
+                </tr>
+                <tr>
+                    <td>Rendang</td>
+                    <td>Sumatra Barat</td>
+                    <td>Daging sapi, santan, rempah</td>
+                    <td>Tinggi</td>
+                </tr>
+                <tr>
+                    <td>Sate Ayam</td>
+                    <td>Jawa</td>
+                    <td>Daging ayam, kacang, kecap</td>
+                    <td>Sedang</td>
+                </tr>
+                <tr>
+                    <td>Pempek</td>
+                    <td>Palembang</td>
+                    <td>Ikan, sagu, cuka</td>
+                    <td>Sedang</td>
+                </tr>
+                <tr>
+                    <td>Gado-gado</td>
+                    <td>Jawa Barat</td>
+                    <td>Sayuran, telur, saus kacang</td>
+                    <td>Mudah</td>
+                </tr>
+            </table>
+        </div>
+        
+        <div class="content" id="kontak">
+            <h2>Kontak dan Informasi</h2>
+            <p>Untuk informasi lebih lanjut tentang wisata di Indonesia, silakan hubungi:</p>
+            
+            <ul>
+                <li><strong>Kementerian Pariwisata Indonesia</strong> - www.indonesia.travel</li>
+                <li><strong>Kantor Pariwisata Daerah</strong> - Setiap provinsi memiliki kantor pariwisata sendiri</li>
+                <li><strong>Tour Guide Bersertifikat</strong> - Dapat ditemukan melalui agen perjalanan terpercaya</li>
+            </ul>
+            
+            <p>Website ini dibuat oleh <strong>Raihan Nur Hidayat (231011402418)</strong> untuk memenuhi UTS mata kuliah Pemrograman Web 1.</p>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; Wisata Indonesia - Dibuat oleh Raihan Nur Hidayat (231011402418)</p>
+        <p>Mata Kuliah: Pemrograman Web 1 - Universitas Pamulang</p>
+    </footer>
+    
+    <script>
+        // Memutar musik latar secara otomatis
+        document.addEventListener('DOMContentLoaded', function() {
+            const audio = document.getElementById('background-music');
+            audio.volume = 0.3; // Mengatur volume agar tidak terlalu keras
+            
+            // Memutar musik setelah interaksi pengguna (karena kebijakan autoplay browser)
+            document.body.addEventListener('click', function() {
+                audio.play().catch(function(error) {
+                    console.log('Autoplay dicegah oleh browser: ', error);
+                });
+            }, { once: true });
+        });
+    </script>
+</body>
+</html>
